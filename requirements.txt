@@ -1,2 +1,4 @@
-aiogram>=3.13,<4
+aiogram>=3.25,<4
 aiohttp>=3.10,<4
+Pillow>=10,<12
+edge-tts>=7,<8
